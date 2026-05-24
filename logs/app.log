@@ -1,0 +1,12 @@
+2026-05-24 19:30:18 INFO  [main] c.s.Session09Ex04Application - Starting Session09Ex04Application using Java 17.0.17 with PID 14462 (/Users/nguyennhatminh/Documents/file code/IT211-JavaWebService/Session09/Session09Ex04/build/classes/java/main started by nguyennhatminh in /Users/nguyennhatminh/Documents/file code/IT211-JavaWebService/Session09/Session09Ex04)
+2026-05-24 19:30:18 INFO  [main] c.s.Session09Ex04Application - The following 1 profile is active: "prod"
+2026-05-24 19:30:18 INFO  [main] o.s.boot.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2026-05-24 19:30:18 INFO  [main] o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2026-05-24 19:30:18 INFO  [main] o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-05-24 19:30:18 INFO  [main] o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.21]
+2026-05-24 19:30:18 INFO  [main] o.s.b.w.c.s.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 381 ms
+2026-05-24 19:30:18 INFO  [main] o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2026-05-24 19:30:18 INFO  [main] o.s.boot.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2026-05-24 19:30:18 INFO  [main] c.s.Session09Ex04Application - Started Session09Ex04Application in 0.863 seconds (process running for 1.216)
+2026-05-24 19:31:50 INFO  [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2026-05-24 19:31:50 INFO  [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown - Graceful shutdown complete
